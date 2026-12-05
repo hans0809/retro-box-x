@@ -103,7 +103,7 @@ idf.py -C firmware/hakimi -B out-hakimi build
 
 ## 与原版哈机米相比需额外购买的硬件
 
-![](media\1.jpg)
-![](media\2.jpg)
-![](media\3.jpg)
-![](media\4.jpg)
+![](media/1.jpg)
+![](media/2.jpg)
+![](media/3.jpg)
+![](media/4.jpg)

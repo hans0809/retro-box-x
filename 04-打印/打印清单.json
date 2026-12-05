@@ -1,0 +1,162 @@
+[
+  {
+    "file": "front_shell.stl",
+    "quantity": 1,
+    "note": "承托屏幕和面板。清理屏幕承台、窗口和合壳止口，先与后座空试合。",
+    "name": "前壳",
+    "status": "必打",
+    "orientation": "按 STL 默认方向直立，底边约 8 mm。切片预览给内部悬空承台和连接舌加局部树状或有机支撑。"
+  },
+  {
+    "file": "rear_base.stl",
+    "quantity": 1,
+    "note": "固定开关、喇叭、充放电板、电池及 PCB。",
+    "name": "后座",
+    "status": "必打",
+    "orientation": "底面贴热床。只给切片预览中悬空的内台阶补支撑，避开螺母槽、接口和止口。"
+  },
+  {
+    "file": "screen_tape_retainer_bezel.stl",
+    "quantity": 1,
+    "note": "从正面装在屏幕外侧的胶台上，先确认窗口居中再贴薄双面胶，胶避开显示区。",
+    "name": "屏幕薄盖框",
+    "status": "必打，可复用同款",
+    "orientation": "平背贴热床，窗口内缘倒角朝上。按原模型约 1 mm 厚打印。"
+  },
+  {
+    "file": "battery_removable_stop_bar.stl",
+    "quantity": 1,
+    "note": "装在后座的电池位，用来限位。装好后给电池软包、封边及引线留空间。",
+    "name": "电池挡条",
+    "status": "必打",
+    "orientation": "按 STL 默认摆放平打。"
+  },
+  {
+    "file": "speaker_washer_2p8_V18_1.stl",
+    "quantity": 1,
+    "note": "四份编号各打一片，喇叭四孔各用一片。螺丝从磁铁侧穿垫片、喇叭孔和后座支柱，拧入外侧螺母。",
+    "name": "喇叭垫片 1",
+    "status": "必打",
+    "orientation": "平面贴热床、沉头凹口朝上，厚 2.8 mm。"
+  },
+  {
+    "file": "speaker_washer_2p8_V18_2.stl",
+    "quantity": 1,
+    "note": "四份编号各打一片，喇叭四孔各用一片。螺丝从磁铁侧穿垫片、喇叭孔和后座支柱，拧入外侧螺母。",
+    "name": "喇叭垫片 2",
+    "status": "必打",
+    "orientation": "平面贴热床、沉头凹口朝上，厚 2.8 mm。"
+  },
+  {
+    "file": "speaker_washer_2p8_V18_3.stl",
+    "quantity": 1,
+    "note": "四份编号各打一片，喇叭四孔各用一片。螺丝从磁铁侧穿垫片、喇叭孔和后座支柱，拧入外侧螺母。",
+    "name": "喇叭垫片 3",
+    "status": "必打",
+    "orientation": "平面贴热床、沉头凹口朝上，厚 2.8 mm。"
+  },
+  {
+    "file": "speaker_washer_2p8_V18_4.stl",
+    "quantity": 1,
+    "note": "四份编号各打一片，喇叭四孔各用一片。螺丝从磁铁侧穿垫片、喇叭孔和后座支柱，拧入外侧螺母。",
+    "name": "喇叭垫片 4",
+    "status": "必打",
+    "orientation": "平面贴热床、沉头凹口朝上，厚 2.8 mm。"
+  },
+  {
+    "file": "PCB_countersink_adapter.stl",
+    "quantity": 4,
+    "note": "PCB 四角各一片，凹面朝沉头螺丝头，由适配垫承托螺丝头。先四角对孔再锁紧。",
+    "name": "PCB 沉头适配垫",
+    "status": "必打",
+    "orientation": "按 STL 默认朝向打印，清通中心孔和沉头凹面。"
+  },
+  {
+    "file": "keycap_default_B.stl",
+    "quantity": 8,
+    "note": "六颗功能键、两颗辅助键。按下到底后确认键帽不擦壳，松开能回弹。",
+    "name": "B 档键帽",
+    "status": "必打",
+    "orientation": "键帽顶面贴热床，十字孔朝上。先打一个验证白轴配合，再复制到八个。"
+  },
+  {
+    "file": "joystick_flat_shaft_adapter.stl",
+    "quantity": 1,
+    "note": "套在摇杆的扁轴上，连接球头。先对齐扁轴方向，用手试套。",
+    "name": "R4 摇杆轴转接件",
+    "status": "必打，可复用已合适的 R4",
+    "orientation": "盲孔朝下，孔内留空。附着不足时加底边。"
+  },
+  {
+    "file": "joystick_ball.stl",
+    "quantity": 1,
+    "note": "压入环装好后，再把球头装在 R4 转接件上。",
+    "name": "摇杆球头",
+    "status": "必打",
+    "orientation": "平底贴热床，插孔朝向热床。孔内留空。"
+  },
+  {
+    "file": "HACHIMO_badge.stl",
+    "quantity": 1,
+    "note": "试放到前壳铭牌位后用薄双面胶固定。",
+    "name": "正面铭牌",
+    "status": "装饰选打",
+    "orientation": "字面朝上。"
+  },
+  {
+    "file": "CYD_carrier_piece_1.stl",
+    "quantity": 1,
+    "note": "四件各打一份，按下方支架图及整机 STEP 对位。模块平装在后座，先插线确认 Type-C 对口，再均匀固定。",
+    "name": "充放电模块支架第 1 件",
+    "status": "必打",
+    "orientation": "保持 STL 默认平放朝向，清理接合面和孔位。"
+  },
+  {
+    "file": "CYD_carrier_piece_2.stl",
+    "quantity": 1,
+    "note": "四件各打一份，按下方支架图及整机 STEP 对位。模块平装在后座，先插线确认 Type-C 对口，再均匀固定。",
+    "name": "充放电模块支架第 2 件",
+    "status": "必打",
+    "orientation": "保持 STL 默认平放朝向，清理接合面和孔位。"
+  },
+  {
+    "file": "CYD_carrier_piece_3.stl",
+    "quantity": 1,
+    "note": "四件各打一份，按下方支架图及整机 STEP 对位。模块平装在后座，先插线确认 Type-C 对口，再均匀固定。",
+    "name": "充放电模块支架第 3 件",
+    "status": "必打",
+    "orientation": "保持 STL 默认平放朝向，清理接合面和孔位。"
+  },
+  {
+    "file": "CYD_carrier_piece_4.stl",
+    "quantity": 1,
+    "note": "四件各打一份，按下方支架图及整机 STEP 对位。模块平装在后座，先插线确认 Type-C 对口，再均匀固定。",
+    "name": "充放电模块支架第 4 件",
+    "status": "必打",
+    "orientation": "保持 STL 默认平放朝向，清理接合面和孔位。"
+  },
+  {
+    "file": "OPTIONAL_left_USB_TF_inner_mask.stl",
+    "quantity": 1,
+    "note": "用约 0.6 mm 可移除胶垫装在左侧开口内侧，确认 USB 插头和 TF 卡仍能自然插拔。",
+    "name": "左侧 USB / TF 内挡片",
+    "status": "选打",
+    "orientation": "按 STL 默认朝向。"
+  },
+  {
+    "file": "OPTIONAL_rear_CHARGE_inner_mask.stl",
+    "quantity": 1,
+    "note": "用约 0.6 mm 可移除胶垫装在后部充电口内侧，确认 Type-C 插头能插到底。",
+    "name": "后部充电口内挡片",
+    "status": "选打",
+    "orientation": "按 STL 默认朝向。"
+  },
+  {
+    "file": "V18_摇杆免胶压入环_三档.stl",
+    "quantity": 1,
+    "note": "先取下球头，从正面把环凸点朝下压入前壳。由 30.00 mm 开始，太松再换下一档。选能按平、不晃且还能拆的一只。装回球头后测试四向、斜角及下压。",
+    "name": "免胶摇杆环",
+    "status": "必打一盘，装一只",
+    "orientation": "圆环平面贴热床、六个凸点朝上。默认摆放从左到右为 30.00 / 30.25 / 30.50 mm。无需支撑。"
+  }
+]

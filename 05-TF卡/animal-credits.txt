@@ -1,0 +1,15 @@
+Animal calls for /sd/animal.pcm, ordered cat, dog, duck.
+Each animal has 12 tuned variations from C through B in its natural register. Each clip is mono signed little-endian PCM16 at 24000 Hz.
+The ANM2 header stores three little-endian uint32 sample counts per variation. The 12 variants for each animal are contiguous, grouped in header order.
+Processed from the source recordings as packaged in ReadTheStupidText (trimmed AAC), then resampled and peak-normalized here.
+https://github.com/ashkansirous/ReadTheStupidText/blob/main/STORE.md#dino-animal-recordings-slice-255
+
+Cat: "cat meow" by tuberatanka
+https://freesound.org/people/tuberatanka/sounds/110011/
+Dog: "Ladrido [Bark]" by SmirnoffLulo
+https://freesound.org/people/SmirnoffLulo/sounds/585873/
+Duck: "single quack from a duck" by Mikes-MultiMedia
+https://freesound.org/people/Mikes-MultiMedia/sounds/418509/
+CC0 1.0: https://creativecommons.org/publicdomain/zero/1.0/
+Pitch correction preserves a portion of the original pitch movement and recording texture.
+The held dog and duck tails are extended from the voiced middle of each tuned recording, using pitch-aligned crossfades and a gradual fade-out.
